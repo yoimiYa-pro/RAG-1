@@ -1,0 +1,15 @@
+{"question": "什么是 RAG 检索增强生成？", "expected_doc_ids": ["doc-rag-intro"], "expected_keywords": ["RAG", "检索增强"]}
+{"question": "向量数据库如何存储文档块？", "expected_doc_ids": ["doc-vector-store"], "expected_keywords": ["向量", "Qdrant"]}
+{"question": "DeepSeek 模型如何接入问答？", "expected_doc_ids": ["doc-llm-config"], "expected_keywords": ["DeepSeek", "LLM"]}
+{"question": "文档上传支持哪些格式？", "expected_doc_ids": ["doc-upload-formats"], "expected_keywords": ["PDF", "上传"]}
+{"question": "分块大小和重叠如何配置？", "expected_doc_ids": ["doc-chunking"], "expected_keywords": ["chunk_size", "分块"]}
+{"question": "相似度阈值如何过滤低分结果？", "expected_doc_ids": ["doc-score-threshold"], "expected_keywords": ["阈值", "score_threshold"]}
+{"question": "重排序 rerank 的作用是什么？", "expected_doc_ids": ["doc-rerank"], "expected_keywords": ["重排", "rerank"]}
+{"question": "混合检索 dense 和 sparse 如何配合？", "expected_doc_ids": ["doc-hybrid-search"], "expected_keywords": ["混合", "sparse"]}
+{"question": "引用对齐如何标注 cited 字段？", "expected_doc_ids": ["doc-citation"], "expected_keywords": ["引用", "cited"]}
+{"question": "会话上下文如何截断？", "expected_doc_ids": ["doc-context"], "expected_keywords": ["上下文", "token"]}
+{"question": "入库失败时如何补偿清理向量？", "expected_doc_ids": ["doc-ingest-compensation"], "expected_keywords": ["补偿", "入库"]}
+{"question": "BGE 嵌入模型如何本地加载？", "expected_doc_ids": ["doc-embedding-bge"], "expected_keywords": ["BGE", "嵌入"]}
+{"question": "DashScope 嵌入 API 如何配置？", "expected_doc_ids": ["doc-embedding-dashscope"], "expected_keywords": ["DashScope", "embedding"]}
+{"question": "SSE 流式问答事件有哪些类型？", "expected_doc_ids": ["doc-sse-events"], "expected_keywords": ["SSE", "token"]}
+{"question": "健康检查接口返回什么？", "expected_doc_ids": ["doc-health"], "expected_keywords": ["health", "健康"]}

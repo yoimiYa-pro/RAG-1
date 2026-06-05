@@ -1,0 +1,56 @@
+/* ===========================================================================
+ * 主题层 · 墨绿书卷（Ink Green）
+ * 做法：覆盖 Element Plus 的设计 token（CSS 变量），一次生效到全局。
+ * accent 取沉静墨绿，底色取有温度的暖米白，区别于通用后台的冷白 + 亮蓝。
+ * =========================================================================== */
+:root {
+  /* 主色阶（与 Element Plus 的 light-N / dark-2 混合规则对齐：light-N = 主色与白色混合 N×10%） */
+  --el-color-primary: #2f6a4f;
+  --el-color-primary-light-3: #6d9784;
+  --el-color-primary-light-5: #97b5a7;
+  --el-color-primary-light-7: #c1d2ca;
+  --el-color-primary-light-8: #d5e1dc;
+  --el-color-primary-light-9: #eaf0ed;
+  --el-color-primary-dark-2: #26553f;
+
+  /* 暖中性底色：页面背景暖米白，容器用极暖白，告别冷灰 */
+  --el-bg-color-page: #f6f4ef;
+  --el-bg-color: #fdfcfa;
+  --el-bg-color-overlay: #fdfcfa;
+  --el-fill-color-blank: #fdfcfa;
+  --el-fill-color-lighter: #f1eee7;
+  --el-fill-color-light: #ece8e0;
+
+  /* 边界色调暖，弱化 1px 边框的冷硬感 */
+  --el-border-color: #d9d3c7;
+  --el-border-color-light: #e3ddd2;
+  --el-border-color-lighter: #ece7dd;
+
+  /* 字体：正文用优化后的中文系统栈；品牌/标题用衬线（带系统回退，web 字体加载失败也优雅） */
+  --el-font-family:
+    -apple-system, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', system-ui,
+    'Helvetica Neue', Arial, sans-serif;
+  --font-serif:
+    'Noto Serif SC', 'Source Han Serif SC', 'Source Han Serif CN', 'Songti SC',
+    'STSong', 'SimSun', serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: var(--el-font-family);
+  background: var(--el-bg-color-page);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
